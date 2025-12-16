@@ -1,0 +1,62 @@
+[01:17:16] [Client thread/INFO]: Setting user: Player78
+[01:17:21] [Client thread/INFO]: LWJGL Version: 2.9.4
+[01:17:26] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:Inventory Dupe (Made by deeropa)
+[01:17:27] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[01:17:27] [Thread-9/INFO]: Initializing LWJGL OpenAL
+[01:17:27] [Thread-9/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[01:17:28] [Thread-9/INFO]: OpenAL initialized.
+[01:17:28] [Sound Library Loader/INFO]: Sound engine started
+[01:17:48] [Client thread/INFO]: Created: 16x16 textures-atlas
+[01:17:50] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:Inventory Dupe (Made by deeropa)
+[01:17:50] [Client thread/INFO]: SoundSystem shutting down...
+[01:17:51] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
+[01:17:51] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[01:17:51] [Thread-11/INFO]: Initializing LWJGL OpenAL
+[01:17:51] [Thread-11/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[01:17:51] [Thread-11/INFO]: OpenAL initialized.
+[01:17:51] [Sound Library Loader/INFO]: Sound engine started
+[01:18:18] [Client thread/INFO]: Created: 512x512 textures-atlas
+[01:18:23] [Server thread/INFO]: Starting integrated minecraft server version 1.8.9
+[01:18:23] [Server thread/INFO]: Generating keypair
+[01:18:25] [Server thread/INFO]: Preparing start region for level 0
+[01:18:26] [Server thread/INFO]: Preparing spawn area: 0%
+[01:18:27] [Server thread/INFO]: Preparing spawn area: 17%
+[01:18:28] [Server thread/INFO]: Preparing spawn area: 24%
+[01:18:29] [Server thread/INFO]: Preparing spawn area: 30%
+[01:18:31] [Server thread/INFO]: Preparing spawn area: 40%
+[01:18:32] [Server thread/INFO]: Preparing spawn area: 56%
+[01:18:33] [Server thread/INFO]: Changing view distance to 12, from 10
+[01:18:37] [Server thread/WARN]: Can't keep up! Did the system time change, or is the server overloaded? Running 2338ms behind, skipping 46 tick(s)
+[01:18:37] [Server thread/INFO]: Player78[local:E:b5a27f37] logged in with entity id 234 at (-245.88281948823723, 75.0, 121.79707140141693)
+[01:18:37] [Server thread/INFO]: Player78 joined the game
+[01:18:39] [Server thread/INFO]: Saving and pausing game...
+[01:18:39] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[01:18:39] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[01:18:39] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[01:18:53] [Server thread/INFO]: Saving and pausing game...
+[01:18:53] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[01:18:54] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[01:18:54] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[01:19:09] [Server thread/INFO]: Player78 has just earned the achievement [Taking Inventory]
+[01:19:09] [Client thread/INFO]: [CHAT] Player78 has just earned the achievement [Taking Inventory]
+[01:19:19] [Server thread/INFO]: Saving and pausing game...
+[01:19:19] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[01:19:19] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[01:19:20] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[01:19:51] [Server thread/INFO]: Saving and pausing game...
+[01:19:51] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[01:19:51] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[01:19:51] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[01:19:52] [Client thread/INFO]: Stopping!
+[01:19:52] [Client thread/INFO]: SoundSystem shutting down...
+[01:19:52] [Server thread/INFO]: Stopping server
+[01:19:52] [Server thread/INFO]: Saving players
+[01:19:52] [Server thread/INFO]: Saving worlds
+[01:19:52] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[01:19:52] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[01:19:52] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[01:19:52] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
+[01:19:52] [Client Shutdown Thread/INFO]: Stopping server
+[01:19:52] [Client Shutdown Thread/INFO]: Saving players
+[01:19:52] [Client Shutdown Thread/INFO]: Saving worlds
+[01:19:52] [Client Shutdown Thread/INFO]: Saving chunks for level 'New World'/Overworld
